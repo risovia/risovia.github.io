@@ -56,5 +56,8 @@
     <h2>{{ home.try_title }}</h2>
     <p class="lead text-pretty">{{ home.try_text }}</p>
   </div>
-  <a class="button" href="{{ site.demo_url }}">{{ home.telegram }}</a>
+  <div class="flex flex-wrap items-center gap-4">
+    <a class="button" href="{{ home.demo_url | relative_url }}">{{ home.demo_questions_cta }}</a>
+    <a class="text-link" href="{{ site.author.contact_url }}">{{ home.contact }}</a>
+  </div>
 </section>

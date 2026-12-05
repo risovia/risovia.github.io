@@ -5,20 +5,21 @@ alt: /en/how-it-works/
 ---
 <section class="page-width article-page">
   <header class="article-intro">
-    <h1>Dal manuale<br><em>alla risposta.</em></h1>
-    <p class="lead text-pretty">Risovia è un assistente documentale configurabile. Un profilo per il catalogo e uno per le procedure interne possono consultare raccolte diverse e rispondere con impostazioni proprie.</p>
+    <h1>Dai una voce<br><em>alle tue procedure.</em></h1>
+    <p class="lead text-pretty">Il team ha già scritto come gestire un reso, fare il passaggio di turno o preparare l’arrivo di un collega. Con Risovia puoi usare quel lavoro per creare un assistente per i clienti, uno per il team o entrambi.</p>
   </header>
   <ol class="workflow grid gap-4 md:grid-cols-3">
-    <li><h2>Prepara le fonti</h2><p>Aggiungi manuali, FAQ, cataloghi o procedure alla raccolta del profilo. Risovia divide i documenti in passaggi e li indicizza, così può ritrovare anche una singola sezione.</p></li>
-    <li><h2>Fai una domanda</h2><p>La ricerca combina parole chiave e significato. Se chiedi come lasciare la macchina a fine turno, può trovare un documento intitolato «Pulizia di apertura e chiusura turno».</p></li>
-    <li><h2>Apri il riferimento</h2><p>Il modello usa il testo recuperato per rispondere. Puoi controllare la fonte, chiedere un chiarimento o chiedere all’assistente di riorganizzare la risposta in una checklist.</p></li>
+    <li><h2>Parti dai documenti che usi</h2><p>Aggiungi manuali, FAQ, cataloghi o procedure alla raccolta del profilo. Risovia divide i documenti in passaggi e li indicizza, così può ritrovare anche una singola sezione.</p></li>
+    <li><h2>Chiedi come parleresti a un collega</h2><p>La ricerca combina parole chiave e significato. Se chiedi come lasciare la macchina a fine turno, può trovare un documento intitolato «Pulizia di apertura e chiusura turno».</p></li>
+    <li><h2>Controlla la fonte</h2><p>Il modello usa il testo recuperato per rispondere. Puoi controllare la fonte, chiedere un chiarimento o chiedere all’assistente di riorganizzare la risposta in una checklist.</p></li>
   </ol>
   <section class="guide-section grid gap-8 md:grid-cols-2">
     <div><h2>Dove gira</h2><p>L’applicazione usa FastAPI, PostgreSQL con pgvector e un worker di indicizzazione in container Docker. Gli embedding multilingue vengono calcolati sulla CPU locale. La generazione usa il provider configurato nell’installazione.</p></div>
     <div><h2>Cosa puoi fare in chat</h2><p>Puoi chiedere spiegazioni, confrontare documenti, allegare immagini quando il profilo lo consente e registrare una richiesta di assistenza. Ordini, pagamenti, prenotazioni e notifiche agli operatori richiedono integrazioni operative.</p></div>
   </section>
   <div class="article-actions flex flex-wrap items-center gap-4">
-    <a class="button" href="{{ '/it/casi-d-uso/' | relative_url }}">Guarda i casi d’uso</a>
+    <a class="button" href="{{ '/it/casi-d-uso/' | relative_url }}">Guarda una risposta completa</a>
     <a class="text-link" href="{{ '/it/guida/' | relative_url }}">Leggi la guida</a>
+    <a class="text-link" href="{{ site.author.contact_url }}">Parliamo del tuo caso</a>
   </div>
 </section>
