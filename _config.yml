@@ -1,0 +1,38 @@
+title: Risovia
+description: "Risovia è un assistente AI per manuali, cataloghi e procedure. Cerca nei documenti, cita le fonti e mantiene il contesto della conversazione."
+url: https://risovia.github.io
+baseurl: ""
+lang: it
+locale: it_IT
+author:
+  name: Antonio Trento
+  url: https://antoniotrento.net/
+repository: risovia/risovia.github.io
+demo_url: https://t.me/meetlytestingbot
+og_image: /assets/brand/social.png
+seo:
+  website_page: /
+  title_suffix: true
+  language_selector: true
+  locales:
+    it: it_IT
+    en: en_GB
+  descriptions:
+    en: "Risovia is an AI assistant for manuals, catalogues and procedures. It searches documents, cites sources and keeps track of the conversation."
+  image_type: image/png
+  image_width: 1200
+  image_height: 630
+og_image_alt: "Risovia"
+markdown: kramdown
+highlighter: rouge
+permalink: /:categories/:title/
+future: false
+timezone: Europe/Rome
+plugins:
+  - jekyll-sitemap
+defaults:
+  - scope: {path: ""}
+    values: {layout: default, lang: it}
+  - scope: {path: en}
+    values: {lang: en}
+exclude: [Gemfile, Gemfile.lock, README.md, Dockerfile, compose.yaml, scripts, docs, vendor, .bundle, .github, _brand]

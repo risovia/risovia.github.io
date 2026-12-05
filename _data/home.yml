@@ -1,0 +1,48 @@
+it:
+  eyebrow: "Assistente AI per documenti"
+  heading: "La tua conoscenza,"
+  heading_emphasis: "pronta a rispondere."
+  lead: "Fai una domanda sui tuoi manuali, cataloghi o procedure. Risovia trova i passaggi pertinenti, risponde e ti indica la fonte da consultare."
+  demo_url: /it/demo/
+  demo_cta: "Prova la demo"
+  details_url: /it/come-funziona/
+  details_cta: "Come funziona"
+  example: "Esempio illustrativo"
+  question: "Come pulisco la lancia vapore dopo l’uso?"
+  answer: "Fai uscire un breve getto di vapore, poi passa un panno umido sulla lancia. Ripeti dopo ogni utilizzo per evitare residui di latte."
+  source: "Aurora Caffè · Pulizia quotidiana"
+  features_title: "Dai documenti alla risposta"
+  features:
+    - title: "Cerca per significato"
+      text: "Fai domande con parole tue. Risovia cerca i passaggi più pertinenti nella raccolta dell’assistente."
+    - title: "Verifica le fonti"
+      text: "Quando la risposta si basa sui documenti, puoi consultare i riferimenti e leggere il contesto."
+    - title: "Continua la conversazione"
+      text: "Approfondisci un dettaglio o riprendi un punto già discusso nella stessa chat."
+  try_title: "Provalo su Telegram"
+  try_text: "La demo include assistenti di esempio per cataloghi, assistenza e procedure. Scegline uno e fai una domanda."
+  telegram: "Apri Telegram"
+en:
+  eyebrow: "AI assistant for your documents"
+  heading: "Your knowledge,"
+  heading_emphasis: "ready to answer."
+  lead: "Ask a question about your manuals, catalogues or procedures. Risovia finds relevant passages, answers and shows you which source to consult."
+  demo_url: /en/demo/
+  demo_cta: "Try the demo"
+  details_url: /en/how-it-works/
+  details_cta: "How it works"
+  example: "Illustrative example"
+  question: "How do I clean the steam wand after use?"
+  answer: "Release a brief burst of steam, then wipe the wand with a damp cloth. Repeat after each use to prevent milk residue from building up."
+  source: "Aurora Caffè · Daily cleaning"
+  features_title: "From documents to answers"
+  features:
+    - title: "Search by meaning"
+      text: "Ask questions in your own words. Risovia finds the most relevant passages in the assistant’s collection."
+    - title: "Follow the sources"
+      text: "When an answer uses your documents, check the references and read the passages in context."
+    - title: "Keep the conversation going"
+      text: "Ask for more detail or return to an earlier point in the same chat."
+  try_title: "Try it on Telegram"
+  try_text: "The demo includes example assistants for catalogues, support and procedures. Pick one and ask a question."
+  telegram: "Open Telegram"

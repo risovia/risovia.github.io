@@ -1,0 +1,6 @@
+it:
+  - {title: "Come funziona", url: /it/come-funziona/}
+  - {title: "Demo", url: /it/demo/}
+en:
+  - {title: "How it works", url: /en/how-it-works/}
+  - {title: "Demo", url: /en/demo/}

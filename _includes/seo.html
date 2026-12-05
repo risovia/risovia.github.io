@@ -1,0 +1,107 @@
+{%- assign seo_title = page.title | default: site.title -%}
+{%- if site.seo.title_suffix and page.title and page.title != site.title -%}
+  {%- assign seo_title = seo_title | append: ' · ' | append: site.title -%}
+{%- endif -%}
+{%- assign seo_language = page.lang | default: site.lang -%}
+{%- assign seo_description = page.description | default: site.seo.descriptions[seo_language] | default: site.description -%}
+{%- assign seo_author = page.author | default: site.author.name -%}
+{%- assign seo_url = page.canonical_url | default: page.url | absolute_url -%}
+{%- assign seo_locale = page.locale | default: site.seo.locales[seo_language] | default: site.locale -%}
+{%- assign seo_robots = page.robots -%}
+{%- if page.url == '/404.html' -%}
+  {%- assign seo_robots = seo_robots | default: 'noindex, follow' -%}
+{%- endif -%}
+{%- assign seo_image = page.og_image | default: page.image | default: site.og_image -%}
+{%- if seo_image -%}
+  {%- assign seo_image_prefix = seo_image | slice: 0, 7 -%}
+  {%- assign seo_image_root = seo_image | slice: 0, 1 -%}
+  {%- assign seo_image_protocol = seo_image | slice: 0, 2 -%}
+  {%- if seo_image_protocol == '//' -%}
+    {%- assign seo_image_url = seo_image | prepend: 'https:' -%}
+  {%- elsif seo_image contains '://' -%}
+    {%- assign seo_image_url = seo_image -%}
+  {%- else -%}
+    {%- unless seo_image_root == '/' or seo_image_prefix == 'assets/' -%}
+      {%- assign seo_image = seo_image | prepend: '/assets/images/' -%}
+    {%- endunless -%}
+    {%- assign seo_image_url = seo_image | absolute_url -%}
+  {%- endif -%}
+  {%- assign seo_image_alt = page.og_image_alt | default: page.image_alt -%}
+  {%- unless page.og_image or page.image -%}
+    {%- assign seo_image_alt = seo_image_alt | default: site.og_image_alt -%}
+  {%- endunless -%}
+{%- endif -%}
+{%- assign seo_translation = nil -%}
+{%- if page.alt and seo_language and page.url != page.alt -%}
+  {%- assign seo_translation = site.pages | where: 'url', page.alt | first -%}
+  {%- unless seo_translation -%}{%- assign seo_translation = site.posts | where: 'url', page.alt | first -%}{%- endunless -%}
+{%- endif -%}
+<title>{{ seo_title | escape }}</title>
+{%- if seo_description %}
+<meta name="description" content="{{ seo_description | escape }}">
+{%- endif %}
+{%- if seo_author %}
+<meta name="author" content="{{ seo_author | escape }}">
+{%- endif %}
+{%- if seo_robots %}
+<meta name="robots" content="{{ seo_robots | escape }}">
+{%- endif %}
+<link rel="canonical" href="{{ seo_url | escape }}">
+{%- unless seo_robots contains 'noindex' or page.redirect %}
+  {%- if page.url == '/' and site.seo.language_selector %}
+<link rel="alternate" hreflang="it" href="{{ '/it/' | absolute_url | escape }}">
+<link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url | escape }}">
+<link rel="alternate" hreflang="x-default" href="{{ seo_url | escape }}">
+  {%- elsif seo_translation.alt == page.url and seo_translation.lang and seo_translation.lang != seo_language %}
+    {%- unless seo_translation.robots contains 'noindex' or seo_translation.redirect %}
+<link rel="alternate" hreflang="{{ seo_language | escape }}" href="{{ seo_url | escape }}">
+<link rel="alternate" hreflang="{{ seo_translation.lang | escape }}" href="{{ seo_translation.url | absolute_url | escape }}">
+      {%- if site.seo.language_selector %}
+        {%- if page.url == '/it/' or page.url == '/en/' %}
+<link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url | escape }}">
+        {%- endif %}
+      {%- endif %}
+    {%- endunless %}
+  {%- endif %}
+{%- endunless %}
+<meta property="og:title" content="{{ seo_title | escape }}">
+{%- if seo_description %}
+<meta property="og:description" content="{{ seo_description | escape }}">
+{%- endif %}
+<meta property="og:url" content="{{ seo_url | escape }}">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+{%- if seo_locale %}
+<meta property="og:locale" content="{{ seo_locale | escape }}">
+{%- endif %}
+{%- if seo_image %}
+<meta property="og:image" content="{{ seo_image_url | escape }}">
+  {%- unless page.og_image or page.image %}
+    {%- assign seo_image_scheme = seo_image_url | slice: 0, 8 %}
+    {%- if seo_image_scheme == 'https://' %}
+<meta property="og:image:secure_url" content="{{ seo_image_url | escape }}">
+    {%- endif %}
+    {%- if site.seo.image_type and site.seo.image_width and site.seo.image_height %}
+<meta property="og:image:type" content="{{ site.seo.image_type | escape }}">
+<meta property="og:image:width" content="{{ site.seo.image_width | escape }}">
+<meta property="og:image:height" content="{{ site.seo.image_height | escape }}">
+    {%- endif %}
+  {%- endunless %}
+  {%- if seo_image_alt %}
+<meta property="og:image:alt" content="{{ seo_image_alt | escape }}">
+  {%- endif %}
+{%- endif %}
+<meta name="twitter:card" content="{% if seo_image %}summary_large_image{% else %}summary{% endif %}">
+<meta name="twitter:title" content="{{ seo_title | escape }}">
+{%- if seo_description %}
+<meta name="twitter:description" content="{{ seo_description | escape }}">
+{%- endif %}
+{%- if seo_image %}
+<meta name="twitter:image" content="{{ seo_image_url | escape }}">
+  {%- if seo_image_alt %}
+<meta name="twitter:image:alt" content="{{ seo_image_alt | escape }}">
+  {%- endif %}
+{%- endif %}
+{%- if site.seo.feed_title %}
+<link rel="alternate" type="application/atom+xml" title="{{ site.seo.feed_title | escape }}" href="{{ '/feed.xml' | relative_url }}">
+{%- endif %}

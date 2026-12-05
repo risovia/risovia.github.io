@@ -1,0 +1,17 @@
+{%- assign schema_url = page.url | absolute_url -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": {{ schema_url | append: '#website' | jsonify }},
+  "url": {{ schema_url | jsonify }},
+  "name": {{ site.title | jsonify }},
+  "description": {{ page.description | default: site.description | jsonify }},
+  "inLanguage": ["it", "en"]{% if site.author.url %},
+  "creator": {
+    "@type": "Person",
+    "name": {{ site.author.name | jsonify }},
+    "url": {{ site.author.url | jsonify }}
+  }{% endif %}
+}
+</script>

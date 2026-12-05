@@ -1,0 +1,23 @@
+{% assign nav = site.data.navigation[page.lang] %}
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand" href="{{ page.lang | prepend: '/' | append: '/' | relative_url }}">{% include brand-logo.html %}</a>
+    {% if page.url != '/' %}
+      <nav class="nav-links" aria-label="{% if page.lang == 'en' %}Main navigation{% else %}Navigazione principale{% endif %}">
+        {% for item in nav %}
+        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+    {% endif %}
+    <div class="nav-actions">
+      {% if page.url != '/' %}
+        {% if page.lang == 'en' %}
+        <a class="language-switch" href="{{ page.alt | default: '/it/' | relative_url }}" lang="it" aria-label="Leggi in italiano">IT</a>
+        {% else %}
+        <a class="language-switch" href="{{ page.alt | default: '/en/' | relative_url }}" lang="en" aria-label="Read in English">EN</a>
+        {% endif %}
+      {% endif %}
+      {% include theme-toggle.html %}
+    </div>
+  </div>
+</header>

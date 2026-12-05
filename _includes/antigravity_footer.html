@@ -1,0 +1,7 @@
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a class="brand" href="{{ page.lang | prepend: '/' | append: '/' | relative_url }}">{% include brand-logo.html %}</a>
+    <p>{% if page.lang == 'en' %}A project by{% else %}Un progetto di{% endif %} <a rel="author" href="{{ site.author.url }}">{{ site.author.name }}</a></p>
+    <a href="{{ site.demo_url }}">Telegram</a>
+  </div>
+</footer>

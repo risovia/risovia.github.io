@@ -1,0 +1,10 @@
+name: risovia-site
+services:
+  site:
+    build: .
+    ports:
+      - "127.0.0.1:4000:4000"
+    volumes:
+      - .:/site
+    environment:
+      JEKYLL_ENV: development
