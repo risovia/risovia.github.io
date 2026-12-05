@@ -9,13 +9,19 @@
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/brand/favicon.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/brand/apple-touch-icon.png' | relative_url }}">
   <script src="{{ '/assets/js/theme-init.js' | relative_url }}"></script>
+  <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+  <script>
+    if (window.tailwind) {
+      tailwind.config = { darkMode: "class", corePlugins: { preflight: false } };
+    }
+  </script>
   <link rel="stylesheet" href="{{ '/assets/css/risovia.css' | relative_url }}">
   <script src="{{ '/assets/js/risovia.js' | relative_url }}" defer></script>
 </head>
-<body>
+<body class="flex min-h-screen flex-col">
   <a class="skip-link" href="#main">{% if page.lang == 'en' %}Skip to content{% else %}Vai al contenuto{% endif %}</a>
   {% include antigravity_nav.html %}
-  <main id="main">{{ content }}</main>
+  <main id="main" class="flex-1">{{ content }}</main>
   {% include antigravity_footer.html %}
 </body>
 </html>

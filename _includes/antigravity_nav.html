@@ -1,15 +1,15 @@
 {% assign nav = site.data.navigation[page.lang] %}
 <header class="site-header">
-  <div class="container nav-inner">
+  <div class="page-width nav-inner flex items-center justify-between gap-[1.3rem] max-[560px]:flex-wrap">
     <a class="brand" href="{{ page.lang | prepend: '/' | append: '/' | relative_url }}">{% include brand-logo.html %}</a>
     {% if page.url != '/' %}
-      <nav class="nav-links" aria-label="{% if page.lang == 'en' %}Main navigation{% else %}Navigazione principale{% endif %}">
+      <nav class="nav-links flex flex-wrap items-center max-[560px]:order-2 max-[560px]:w-full" aria-label="{% if page.lang == 'en' %}Main navigation{% else %}Navigazione principale{% endif %}">
         {% for item in nav %}
         <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
         {% endfor %}
       </nav>
     {% endif %}
-    <div class="nav-actions">
+    <div class="nav-actions flex flex-wrap items-center">
       {% if page.url != '/' %}
         {% if page.lang == 'en' %}
         <a class="language-switch" href="{{ page.alt | default: '/it/' | relative_url }}" lang="it" aria-label="Leggi in italiano">IT</a>

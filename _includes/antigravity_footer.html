@@ -1,5 +1,5 @@
 <footer class="site-footer">
-  <div class="container footer-inner">
+  <div class="page-width footer-inner flex flex-wrap items-center justify-between gap-[1.3rem] max-[560px]:justify-start">
     <a class="brand" href="{{ page.lang | prepend: '/' | append: '/' | relative_url }}">{% include brand-logo.html %}</a>
     <p>{% if page.lang == 'en' %}A project by{% else %}Un progetto di{% endif %} <a rel="author" href="{{ site.author.url }}">{{ site.author.name }}</a></p>
     <a href="{{ site.demo_url }}">Telegram</a>

@@ -4,7 +4,7 @@ Sito pubblico bilingue del progetto Risovia. La demo dell'assistente è su Teleg
 
 ## Sviluppo
 
-Il sito usa Jekyll 4.3 e riprende la struttura di [Helmsman Trading](https://github.com/HelmsmanTrading/HelmsmanTrading.github.io), con layout predefinito, navigazione e footer in include, e le pagine in `it/` ed `en/`. La build GitHub Actions segue il flusso di [Telario](https://github.com/telario/telario.github.io).
+Il sito usa Jekyll 4.3 e riprende la struttura di [Helmsman Trading](https://github.com/HelmsmanTrading/HelmsmanTrading.github.io), con layout predefinito, navigazione e footer in include, e le pagine in `it/` ed `en/`. Il layout usa lo stesso caricamento Tailwind di Helmsman per le classi di utilità, con il foglio di stile Risovia per colori, caratteri e componenti. La build GitHub Actions segue il flusso di [Telario](https://github.com/telario/telario.github.io).
 
 ```sh
 bundle install
