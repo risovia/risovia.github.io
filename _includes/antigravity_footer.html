@@ -1,7 +1,56 @@
+{% assign footer_language = page.lang | default: site.lang %}
+{% assign footer_home = footer_language | prepend: '/' | append: '/' %}
+{% assign footer_current = page.url %}
+{% if page.url == '/' or page.url == '/404.html' %}
+  {% assign footer_current = footer_home %}
+{% endif %}
+{% assign footer_it = '/it/' %}
+{% assign footer_en = '/en/' %}
+{% if footer_language == 'en' %}
+  {% assign footer_it = page.alt | default: footer_it %}
+  {% assign footer_en = footer_current %}
+{% else %}
+  {% assign footer_it = footer_current %}
+  {% assign footer_en = page.alt | default: footer_en %}
+{% endif %}
 <footer class="site-footer">
-  <div class="page-width footer-inner flex flex-wrap items-center justify-between gap-[1.3rem] max-[560px]:justify-start">
-    <a class="brand" href="{{ page.lang | prepend: '/' | append: '/' | relative_url }}">{% include brand-logo.html %}</a>
-    <p>{% if page.lang == 'en' %}A project by{% else %}Un progetto di{% endif %} <a rel="author" href="{{ site.author.url }}">{{ site.author.name }}</a></p>
-    <a href="{{ site.demo_url }}">Telegram</a>
+  <div class="page-width">
+    <div class="footer-grid grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-[minmax(0,1.4fr)_repeat(3,minmax(0,1fr))] md:gap-x-8">
+      <div class="footer-brand col-span-2 md:col-span-1">
+        <a class="brand" href="{{ footer_home | relative_url }}">{% include brand-logo.html %}</a>
+        <p>{% if footer_language == 'en' %}Your knowledge, ready to answer.{% else %}La tua conoscenza, pronta a rispondere.{% endif %}</p>
+      </div>
+      <nav class="footer-group" aria-labelledby="footer-explore-heading">
+        <h2 id="footer-explore-heading">{% if footer_language == 'en' %}Explore{% else %}Esplora{% endif %}</h2>
+        <ul role="list">
+          {% for item in site.data.navigation[footer_language] %}
+            {% unless item.url contains '/demo/' %}
+              <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+            {% endunless %}
+          {% endfor %}
+        </ul>
+      </nav>
+      <nav class="footer-group" aria-labelledby="footer-demo-heading">
+        <h2 id="footer-demo-heading">{% if footer_language == 'en' %}Try Risovia{% else %}Prova Risovia{% endif %}</h2>
+        <ul role="list">
+          <li><a href="{{ footer_home | append: 'demo/' | relative_url }}">{% if footer_language == 'en' %}Demo and sample questions{% else %}Demo e domande di prova{% endif %}</a></li>
+          <li><a href="{{ site.demo_url }}">{% if footer_language == 'en' %}Open the Telegram bot{% else %}Apri il bot Telegram{% endif %}</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-group col-span-2 md:col-span-1" aria-labelledby="footer-project-heading">
+        <h2 id="footer-project-heading">{% if footer_language == 'en' %}Project{% else %}Progetto{% endif %}</h2>
+        <ul role="list">
+          <li><a href="{{ site.author.url }}" rel="author">{{ site.author.name }}</a></li>
+          <li><a href="{{ site.author.contact_url }}">{% if footer_language == 'en' %}Contact{% else %}Contatti{% endif %}</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom flex flex-wrap items-center justify-between gap-3">
+      <small>© {{ site.time | date: '%Y' }} {{ site.title }}</small>
+      <nav class="footer-languages flex flex-wrap gap-2" aria-label="{% if footer_language == 'en' %}Site language{% else %}Lingua del sito{% endif %}">
+        <a href="{{ footer_it | relative_url }}" lang="it" hreflang="it"{% if footer_language == 'it' %} aria-current="true"{% endif %}>Italiano</a>
+        <a href="{{ footer_en | relative_url }}" lang="en" hreflang="en"{% if footer_language == 'en' %} aria-current="true"{% endif %}>English</a>
+      </nav>
+    </div>
   </div>
 </footer>

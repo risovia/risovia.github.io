@@ -7,6 +7,7 @@ locale: it_IT
 author:
   name: Antonio Trento
   url: https://antoniotrento.net/
+  contact_url: https://antoniotrento.net/contatti/
 repository: risovia/risovia.github.io
 demo_url: https://t.me/meetlytestingbot
 og_image: /assets/brand/social.png
