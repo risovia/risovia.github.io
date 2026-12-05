@@ -1,15 +1,20 @@
 ---
 title: "Telegram demo"
-description: "Try Risovia on Telegram with sample assistants for catalogues, customer support and internal procedures."
+description: "Try four Risovia assistants on Telegram. Find the command to select a profile and copy a sample question, with a follow-up to try."
 alt: /it/demo/
 ---
-<section class="page-width inner-page">
-  <h1>Try Risovia on Telegram</h1>
-  <p class="lead text-pretty">Open the “Meetly Test” bot, press Start and type <code>/assistenti</code> to see the available profiles.</p>
-  <div class="actions flex flex-wrap items-center gap-y-[.85rem] gap-x-[1.35rem]"><a class="button" href="{{ site.demo_url }}">Open the Telegram bot</a></div>
-  <div class="scenario">
-    <h2>A question to try</h2>
-    <p>Type <code>/usa officina</code> to select Aurora Caffè, then ask “How do I clean the steam wand after use?” You can ask a follow-up in the same chat.</p>
-    <p>The demo uses sample documentation. Use general questions and keep personal information and confidential documents out of the demo.</p>
-  </div>
+<section class="page-width article-page">
+  <header class="article-intro">
+    <h1>Try Risovia<br><em>on Telegram.</em></h1>
+    <p class="lead text-pretty">The demo bot is called “Meetly Test”. Open it, press Start and send the command for the profile you want to explore. Copy a question below and send it to the bot.</p>
+    <div class="actions"><a class="button" href="{{ site.demo_url }}">Open the Telegram bot</a></div>
+  </header>
+  <h2 class="demo-title">Questions to copy</h2>
+  {% include demo-prompts.html %}
+  <section class="next-steps">
+    <h2>Follow up on the first answer</h2>
+    <p>Ask the follow-up in the same chat and use <code>/memoria</code> to see what the bot has kept. <code>/assistenti</code> lists every profile, and <code>/reset</code> starts a new conversation.</p>
+    <p>Use the sample data provided. Keep personal information and confidential documents out of the demo.</p>
+    <a class="text-link" href="{{ '/en/use-cases/' | relative_url }}">Read the sources for all four examples</a>
+  </section>
 </section>

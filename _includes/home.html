@@ -1,32 +1,52 @@
 {% assign home = site.data.home[page.lang] %}
-<section class="hero page-width grid items-center gap-[clamp(2rem,7vw,7rem)] min-[851px]:grid-cols-[minmax(0,1.12fr)_minmax(0,.88fr)]">
-  <div class="hero-copy">
+{% assign scenarios = site.data.scenarios[page.lang] %}
+{% assign example = scenarios.cases | first %}
+<section class="hero home-hero page-width grid items-center gap-[clamp(2rem,7vw,7rem)] min-[851px]:grid-cols-[minmax(0,1.12fr)_minmax(0,.88fr)]">
+  <div>
     <p class="eyebrow">{{ home.eyebrow }}</p>
     <h1>{{ home.heading }}<br><em>{{ home.heading_emphasis }}</em></h1>
     <p class="lead text-pretty">{{ home.lead }}</p>
-    <div class="actions flex flex-wrap items-center gap-y-[.85rem] gap-x-[1.35rem]">
+    <div class="actions flex flex-wrap items-center gap-x-[1.35rem] gap-y-[.85rem]">
       <a class="button" href="{{ home.demo_url | relative_url }}">{{ home.demo_cta }}</a>
       <a class="text-link" href="{{ home.details_url | relative_url }}">{{ home.details_cta }}</a>
     </div>
   </div>
   <figure class="answer-card min-w-0 max-[850px]:max-w-[37rem]">
-    <div class="answer-head flex flex-wrap items-center gap-2">{% include brand-logo.html %}<figcaption>{{ home.example }}</figcaption></div>
-    <p class="question">{{ home.question }}</p>
+    <figcaption class="answer-head flex flex-wrap items-center gap-2">
+      {% include brand-logo.html %}<span class="example-label">{{ home.example }}</span>
+    </figcaption>
+    <p class="question">{{ example.question }}</p>
     <div class="answer">
-      <p>{{ home.answer }}</p>
-      <span class="source"><span class="source-icon" aria-hidden="true"></span>{{ home.source }}</span>
+      <p>{{ example.answer }}</p>
+      <span class="source"><span class="source-icon" aria-hidden="true"></span>{{ example.source }}</span>
     </div>
+    <a class="example-link text-link" href="{{ home.cases_url | relative_url }}#{{ example.id }}">{{ home.source_link }}</a>
   </figure>
+</section>
+<section class="product-section">
+  <div class="page-width grid items-center gap-10 lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)]">
+    <div>
+      <h2>{{ home.product_title }}</h2>
+      <p class="lead text-pretty">{{ home.product_text }}</p>
+      <a class="text-link" href="{{ home.product_url | relative_url }}">{{ home.product_cta }}</a>
+    </div>
+    <figure class="product-screen">
+      <img src="{{ '/assets/screens/aurora-guide.webp' | relative_url }}" width="1480" height="712" alt="{{ home.screenshot_alt | escape }}" loading="lazy">
+      <figcaption>{{ home.screenshot_caption }}</figcaption>
+    </figure>
+  </div>
 </section>
 <section class="features">
   <div class="page-width">
     <h2>{{ home.features_title }}</h2>
-    <div class="feature-grid grid gap-[1.7rem] min-[561px]:grid-cols-3">
-      {% for feature in home.features %}
-      <div>
-        <h3>{{ feature.title }}</h3>
-        <p>{{ feature.text }}</p>
-      </div>
+    <div class="case-index grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      {% for example in scenarios.cases %}
+        <article class="case-card flex flex-col">
+          <p class="case-category">{{ example.category }}</p>
+          <h3>{{ example.name }}</h3>
+          <p>{{ example.summary }}</p>
+          <a class="text-link" href="{{ home.cases_url | relative_url }}#{{ example.id }}">{{ home.cases_cta }}<span class="sr-only"> · {{ example.name }}</span></a>
+        </article>
       {% endfor %}
     </div>
   </div>

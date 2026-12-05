@@ -1,15 +1,20 @@
 ---
 title: "Demo su Telegram"
-description: "Prova Risovia su Telegram con assistenti dimostrativi per cataloghi, assistenza e procedure interne."
+description: "Prova quattro assistenti Risovia su Telegram. Trova il comando per scegliere il profilo e una domanda da copiare, con un esempio di seguito."
 alt: /en/demo/
 ---
-<section class="page-width inner-page">
-  <h1>Prova Risovia su Telegram</h1>
-  <p class="lead text-pretty">Apri il bot «Meetly Test», premi Avvia e scrivi <code>/assistenti</code> per vedere i profili disponibili.</p>
-  <div class="actions flex flex-wrap items-center gap-y-[.85rem] gap-x-[1.35rem]"><a class="button" href="{{ site.demo_url }}">Apri il bot su Telegram</a></div>
-  <div class="scenario">
-    <h2>Una domanda da provare</h2>
-    <p>Scrivi <code>/usa officina</code> per scegliere Aurora Caffè, poi chiedi «Come pulisco la lancia vapore dopo l’uso?». Puoi chiedere un chiarimento nella stessa chat.</p>
-    <p>La demo usa documentazione di esempio. Per provarla usa domande generiche, senza caricare dati personali o documenti riservati.</p>
-  </div>
+<section class="page-width article-page">
+  <header class="article-intro">
+    <h1>Prova Risovia<br><em>su Telegram.</em></h1>
+    <p class="lead text-pretty">Il bot della demo si chiama «Meetly Test». Aprilo, premi Avvia e manda il comando del profilo che vuoi provare. Copia una domanda qui sotto e inviala al bot.</p>
+    <div class="actions"><a class="button" href="{{ site.demo_url }}">Apri il bot su Telegram</a></div>
+  </header>
+  <h2 class="demo-title">Domande da copiare</h2>
+  {% include demo-prompts.html %}
+  <section class="next-steps">
+    <h2>Continua dalla prima risposta</h2>
+    <p>Prova la domanda successiva nella stessa chat e usa <code>/memoria</code> per vedere cosa ha conservato il bot. <code>/assistenti</code> mostra tutti i profili, <code>/reset</code> avvia una nuova conversazione.</p>
+    <p>Usa i dati di esempio della demo. Tieni fuori dati personali e documenti riservati.</p>
+    <a class="text-link" href="{{ '/it/casi-d-uso/' | relative_url }}">Leggi le fonti dei quattro esempi</a>
+  </section>
 </section>

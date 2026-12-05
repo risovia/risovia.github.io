@@ -1,0 +1,23 @@
+{% assign scenarios = site.data.scenarios[page.lang] %}
+{% assign labels = scenarios.labels %}
+<div class="demo-prompts grid gap-4 md:grid-cols-2" data-demo-prompts>
+  {% for example in scenarios.cases %}
+  <article class="demo-card">
+    <div class="demo-card-head flex flex-wrap items-baseline justify-between gap-2">
+      <h3>{{ example.name }}</h3>
+      <code>{{ example.command }}</code>
+    </div>
+    <p data-prompt>{{ example.question }}</p>
+    <div class="prompt-action flex flex-wrap items-center gap-3">
+      <button class="button button-outline" type="button" data-copy data-copied="{{ labels.copied }}" data-failed="{{ labels.failed }}" hidden>{{ labels.copy }}</button>
+      <span class="copy-status" role="status"></span>
+    </div>
+    <details class="prompt-follow">
+      <summary>{{ labels.follow }}</summary>
+      <p>{{ example.follow }}</p>
+    </details>
+  </article>
+  {% endfor %}
+</div>
+
+<script src="{{ '/assets/js/demo.js' | relative_url }}" defer></script>

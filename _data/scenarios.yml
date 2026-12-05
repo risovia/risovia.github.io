@@ -1,0 +1,86 @@
+it:
+  labels: {question: "Domanda", source: "Leggi il passaggio della fonte", follow: "Domanda successiva", copy: "Copia domanda", copied: "Copiata", failed: "Seleziona il testo per copiarlo", command: "Comando Telegram"}
+  cases:
+    - id: aurora
+      name: Aurora Caffè
+      category: "Assistenza tecnica"
+      summary: "Trasforma il manuale in una checklist per il cambio turno."
+      command: /usa officina
+      question: "Mi prepari una checklist di apertura e chiusura?"
+      answer: "In apertura controlla lo stato esterno, la pulizia, gli accessori, i livelli accessibili e il programma selezionato. In chiusura segui l’ordine previsto dal manuale e usa i prodotti approvati. Registra le attività del turno e lascia la manutenzione tecnica al personale incaricato."
+      source: "Pulizia di apertura e chiusura turno"
+      excerpt: "In apertura verificare segni esterni di danno, livelli accessibili, pulizia, accessori e programma corretto. In chiusura seguire la sequenza del manuale con i soli prodotti approvati."
+      follow: "Puoi dividerla tra chi apre e chi chiude e aggiungere un controllo da registrare?"
+    - id: emporio
+      name: Emporio Verde
+      category: "Assistenza clienti"
+      summary: "Distingue una segnalazione per danno da un reso per ripensamento."
+      command: /usa emporio
+      question: "Ho ricevuto un articolo rotto. Cosa devo mandare all’assistenza?"
+      answer: "Prepara il riferimento dell’ordine e una descrizione del danno. Aggiungi foto dell’imballaggio e dell’articolo se puoi scattarle in sicurezza. Segnala l’accaduto come danno alla consegna."
+      source: "Prodotto rotto distinto dal ripensamento"
+      excerpt: "Un danno o difetto deve essere segnalato con riferimento ordine, descrizione e foto dell’imballaggio e del prodotto se ottenibili in sicurezza."
+      follow: "Mi scrivi un messaggio breve da inviare, lasciando uno spazio per il numero d’ordine?"
+    - id: nimbus
+      name: Nimbus Desk
+      category: "Supporto software"
+      summary: "Spiega come verificare che un’esportazione sia riutilizzabile."
+      command: /usa cloud
+      question: "Come verifico che un’esportazione sia utile?"
+      answer: "Controlla che l’archivio contenga i dati attesi, che il formato sia leggibile e che i file si aprano in un ambiente controllato. Annota il periodo coperto, chi conserva l’archivio e l’esito della prova."
+      source: "Esportazione come prova di recuperabilità"
+      excerpt: "Un file esportato deve essere verificato: contenuti attesi, formato, integrità e accessibilità da un ambiente controllato."
+      follow: "Puoi trasformare questi controlli in una scheda da compilare durante la prova?"
+    - id: orizzonte
+      name: Orizzonte Team
+      category: "Procedure interne"
+      summary: "Usa la documentazione per organizzare l’onboarding di un nuovo collega."
+      command: /usa team
+      question: "Mi prepari il programma della prima settimana?"
+      answer: "Il primo giorno identifica il referente, organizza l’agenda e verifica dispositivi e accessi autorizzati. Nei giorni seguenti affianca il collega sugli strumenti e sulle procedure del ruolo, poi concorda un’attività guidata e una verifica con il responsabile."
+      source: "Piano dei primi cinque giorni"
+      excerpt: "Il primo giorno serve a identificare referente, agenda, dispositivi e accessi autorizzati. Nei giorni successivi si affrontano strumenti, procedure del ruolo, un’attività guidata e una verifica con il responsabile."
+      follow: "Il collega farà supporto clienti. Adatti il programma a quattro giorni?"
+en:
+  labels: {question: "Question", source: "Read the source excerpt", follow: "Follow-up question", copy: "Copy question", copied: "Copied", failed: "Select the question to copy it", command: "Telegram command"}
+  cases:
+    - id: aurora
+      name: Aurora Caffè
+      category: "Technical support"
+      summary: "Turn a manual into a checklist for the handover between shifts."
+      command: /usa officina
+      question: "Can you make an opening and closing checklist?"
+      answer: "At opening, check the exterior, cleaning, accessories, accessible levels and the selected programme. At closing, follow the manual’s sequence and use the approved products. Record shift tasks and leave technical maintenance to the appointed staff."
+      source: "Opening and closing shift cleaning"
+      excerpt: "At opening, look for external signs of damage, check accessible levels, cleanliness, accessories and the correct programme. At closing, follow the manual’s sequence using only approved products."
+      follow: "Can you separate opening from closing and add a check to record?"
+    - id: emporio
+      name: Emporio Verde
+      category: "Customer support"
+      summary: "Identify the information needed to report a damaged delivery."
+      command: /usa emporio
+      question: "An item arrived broken. What should I send to support?"
+      answer: "Gather the order reference and describe the damage. Include photos of the packaging and item if you can take them safely. Report the issue as damage on delivery."
+      source: "Damaged products and change-of-mind returns"
+      excerpt: "Report damage or defects with the order reference, a description and photographs of the packaging and product where these can be obtained safely."
+      follow: "Write a short message and leave a blank for the order number."
+    - id: nimbus
+      name: Nimbus Desk
+      category: "Software support"
+      summary: "Explain how to check that an export can be used again."
+      command: /usa cloud
+      question: "How do I verify that an export is useful?"
+      answer: "Check that the archive includes the expected data, that the format is readable and that you can open the files in a controlled environment. Record the period covered, who keeps the archive and the outcome of the test."
+      source: "Using an export as a recovery check"
+      excerpt: "Check exported files for the expected content, format, integrity and accessibility from a controlled environment."
+      follow: "Turn these checks into a worksheet to complete during the test."
+    - id: orizzonte
+      name: Orizzonte Team
+      category: "Internal procedures"
+      summary: "Use documented procedures to plan a colleague’s induction."
+      command: /usa team
+      question: "Can you plan the first week for a new colleague?"
+      answer: "On day one, identify the contact person and check the schedule, devices and authorised access. Over the next few days, cover the tools and role-specific procedures. Agree on a guided task and a review with the manager."
+      source: "A plan for the first five days"
+      excerpt: "Use the first day to identify the contact person, schedule, devices and authorised access. The following days cover role tools and procedures, a guided task and a manager review."
+      follow: "They will work in customer support. Can you adapt the plan to four days?"

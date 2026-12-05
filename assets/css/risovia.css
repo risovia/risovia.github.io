@@ -74,21 +74,13 @@ p { margin: 0; }
 .answer-card, .mark-panel { margin: 0; padding: clamp(1.1rem, 3.5vw, 2.55rem); background: var(--lavender); border: 1px solid var(--line); border-radius: .85rem; }
 .mark-panel img { height: auto; max-width: 79%; }
 .answer-head { font-weight: 700; font-size: 1.1rem; }
-.answer-head figcaption { margin-left: auto; font-size: .82rem; font-weight: 400; color: var(--muted); }
 .question { margin: 1.65rem 0 .7rem auto; padding: .7rem .95rem; max-width: 85%; border-radius: .65rem .65rem .1rem .65rem; background: var(--accent); color: var(--on-accent); }
 .answer { padding: .95rem; border-radius: .1rem .65rem .65rem .65rem; background: var(--paper); }
 .source { display: inline-flex; align-items: center; gap: .45rem; margin-top: .9rem; font-size: .82rem; color: var(--muted); }
 .source-icon { display: inline-block; flex: 0 0 .6rem; height: .7rem; background: var(--amber); border-radius: .15rem; }
 .features { border-block: 1px solid var(--line); background: var(--paper); padding-block: clamp(2.75rem, 6vw, 5.2rem); }
-.feature-grid { margin-top: 1.85rem; }
-.feature-grid > div { border-top: 1px solid var(--line); padding-top: 1rem; }
-.feature-grid p, .steps p, .scenario p { color: var(--muted); margin-top: .55rem; }
 .closing { padding-block: 4rem; }
 .inner-page { max-width: 53rem; padding-block: clamp(3.4rem, 8vw, 7rem); }
-.steps { margin: 2.4rem 0; padding-left: 1.45rem; }
-.steps li { padding: 1.25rem 0 1.25rem .4rem; border-top: 1px solid var(--line); }
-.steps h2, .scenario h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); }
-.scenario { background: var(--lavender); border: 1px solid var(--line); padding: 1.45rem; border-radius: .8rem; margin-top: 2.4rem; }
 code { padding: .1em .3em; background: var(--paper); border: 1px solid var(--line); border-radius: .22em; font-size: .92em; }
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { padding-block: 1.3rem; font-size: .94rem; }
@@ -97,3 +89,66 @@ code { padding: .1em .3em; background: var(--paper); border: 1px solid var(--lin
   .nav-inner { padding-block: .65rem; gap: .4rem .8rem; }
   .nav-actions { gap: .5rem; }
 }
+
+.example-label { margin-left: auto; font-size: .82rem; font-weight: 400; color: var(--muted); }
+.example-link { display: inline-block; margin-top: 1.15rem; }
+.product-section { background: #17233f; color: #f8f7f1; padding-block: clamp(2.8rem, 7vw, 6rem); }
+.product-section .lead, .product-screen figcaption { color: #cad2e9; }
+.product-section .text-link { color: #d3d5ff; display: inline-block; margin-top: 1.1rem; }
+.product-screen, .document-screen { margin: 0; min-width: 0; }
+.product-screen img, .document-screen img { display: block; width: 100%; height: auto; border-radius: .65rem; }
+.product-screen img { border: .4rem solid #384767; }
+.product-screen figcaption, .document-screen figcaption { margin-top: .55rem; font-size: .84rem; }
+.document-screen figcaption { color: var(--muted); }
+.case-index { margin-top: 1.75rem; }
+.case-card, .demo-card, .workflow > li { padding: clamp(1.05rem, 2.2vw, 1.65rem); background: var(--canvas); border: 1px solid var(--line); border-radius: .7rem; }
+.case-category { color: var(--accent); font-size: .88rem; font-weight: 700; margin-bottom: .55rem; }
+.case-card h3, .demo-card h3 { font-family: var(--serif); font-size: 1.85rem; font-weight: 400; }
+.case-card > p:not(.case-category) { margin-top: .35rem; padding-bottom: 1rem; color: var(--muted); }
+.case-card .text-link { margin-top: auto; }
+.article-page { width: min(100% - 3rem, 68rem); padding-block: clamp(3rem, 7.5vw, 6.5rem); }
+.article-intro { max-width: 55rem; margin-bottom: clamp(1.7rem, 6vw, 4rem); }
+.article-intro .lead { max-width: 53ch; }
+.article-actions { margin-top: 2rem; }
+.case-jumps { margin-bottom: 1.35rem; }
+.case-jumps a { padding: .42rem .82rem; border: 1px solid var(--line); border-radius: 2rem; color: var(--accent); text-decoration: none; }
+.case-jumps a:hover { background: var(--lavender); }
+.case-study, .guide-section { scroll-margin-top: 1.2rem; }
+.case-study { border: 1px solid var(--line); padding: clamp(1.05rem, 4vw, 2.25rem); background: var(--paper); border-radius: .8rem; }
+.case-study:target { border-color: var(--accent); }
+.case-study h2, .guide-section h2, .next-steps h2, .demo-title { font-size: clamp(2.2rem, 4.5vw, 3.65rem); }
+.case-study h2 + p { margin-top: .65rem; color: var(--muted); }
+.case-command { margin-top: 1.1rem; font-size: .9rem; }
+.case-transcript { padding: clamp(.85rem, 2vw, 1.4rem); background: var(--lavender); border-radius: .6rem; }
+.case-transcript dl { margin: 0; }
+.case-transcript dt { font-weight: 700; font-size: .84rem; }
+.case-transcript dd { margin: .25rem 0 1rem; }
+.case-transcript .case-question { font-weight: 700; }
+.case-source, .prompt-follow { border-top: 1px solid var(--line); padding-top: .75rem; }
+.case-source summary, .prompt-follow summary { cursor: pointer; color: var(--accent); font-weight: 700; font-size: .94rem; }
+.case-source blockquote { margin: .75rem 0 0; background: var(--paper); border-left: .2rem solid var(--accent); padding: .65rem .85rem; }
+.case-source cite { display: inline-block; color: var(--muted); font-size: .88rem; margin-top: .55rem; }
+.case-follow { margin-top: 1rem; color: var(--muted); }
+.case-follow strong { display: block; font-size: .84rem; color: var(--ink); }
+.demo-title { margin-bottom: 1.2rem; }
+.demo-card, .workflow > li { background: var(--paper); }
+.demo-card > p { margin-top: .4rem; }
+.prompt-action { margin-block: .85rem; }
+.prompt-action .button { min-height: 2.55rem; padding: .4rem .8rem; font-size: .9rem; cursor: pointer; }
+.prompt-action .button[hidden] { display: none; }
+.copy-status { color: var(--muted); font-size: .88rem; }
+.prompt-follow p { margin-top: .4rem; }
+.next-steps, .guide-section { margin-top: 2.4rem; border-top: 1px solid var(--line); padding-top: 1.65rem; }
+.next-steps p, .guide-section p { color: var(--muted); max-width: 65ch; margin-top: .7rem; }
+.guide-section :is(.button, .text-link), .next-steps .text-link { margin-top: 1rem; display: inline-flex; }
+.workflow { margin: 0; padding: 0; list-style: none; }
+.workflow h2 { font-size: clamp(1.9rem, 3vw, 2.65rem); }
+.workflow p { color: var(--muted); margin-top: .65rem; }
+@media (max-width: 560px) {
+  .article-page { width: calc(100% - 2rem); }
+  .case-transcript, .demo-card, .case-card { overflow-wrap: anywhere; }
+}
+
+.home-hero { padding-block: clamp(3.1rem, 6.7vw, 5.45rem); }
+.home-hero h1 { font-size: clamp(3.2rem, 6.3vw, 6.65rem); }
+.root-preview { padding: clamp(.85rem, 2.3vw, 1.65rem); background: var(--lavender); border: 1px solid var(--line); border-radius: .85rem; }

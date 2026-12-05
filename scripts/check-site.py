@@ -57,7 +57,13 @@ def route(path):
 
 
 pages = {route(path): Page(path) for path in SITE.rglob("*.html")}
-expected = {"/", "/it/", "/en/", "/it/come-funziona/", "/en/how-it-works/", "/it/demo/", "/en/demo/", "/404.html"}
+expected = {
+    "/", "/it/", "/en/", "/404.html",
+    "/it/come-funziona/", "/en/how-it-works/",
+    "/it/casi-d-uso/", "/en/use-cases/",
+    "/it/guida/", "/en/guide/",
+    "/it/demo/", "/en/demo/",
+}
 assert pages.keys() == expected, pages.keys()
 
 for url, page in pages.items():

@@ -1,6 +1,10 @@
 it:
   - {title: "Come funziona", url: /it/come-funziona/}
+  - {title: "Casi d’uso", url: /it/casi-d-uso/}
+  - {title: "Guida", url: /it/guida/}
   - {title: "Demo", url: /it/demo/}
 en:
   - {title: "How it works", url: /en/how-it-works/}
+  - {title: "Use cases", url: /en/use-cases/}
+  - {title: "Guide", url: /en/guide/}
   - {title: "Demo", url: /en/demo/}

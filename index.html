@@ -1,14 +1,41 @@
 ---
 title: "Assistente AI per documenti"
+description: "Risovia cerca nei manuali, cataloghi e procedure. Esplora la biblioteca dimostrativa, confronta le risposte con le fonti e prova gli assistenti su Telegram."
 ---
-<section class="hero page-width grid items-center gap-[clamp(2rem,7vw,7rem)] min-[851px]:grid-cols-[minmax(0,1.12fr)_minmax(0,.88fr)]">
+<section class="hero home-hero page-width grid items-center gap-[clamp(2rem,6vw,6rem)] min-[851px]:grid-cols-[minmax(0,1.12fr)_minmax(0,.88fr)]">
   <div>
+    <p class="eyebrow">Risovia · Assistenti documentali AI</p>
     <h1>La tua conoscenza,<br><em>pronta a rispondere.</em></h1>
-    <p class="lead text-pretty" lang="en">Your knowledge, ready to answer.</p>
-    <div class="actions flex flex-wrap items-center gap-y-[.85rem] gap-x-[1.35rem]">
-      <a class="button" href="{{ '/it/' | relative_url }}" lang="it">Italiano</a>
-      <a class="button button-outline" href="{{ '/en/' | relative_url }}" lang="en">English</a>
+    <p class="lead text-pretty">Interroga manuali, cataloghi e procedure. Risovia trova il passaggio utile e ti mostra da dove arriva la risposta.</p>
+    <div class="actions flex flex-wrap items-center gap-x-[1.35rem] gap-y-[.85rem]">
+      <a class="button" href="{{ '/it/' | relative_url }}" lang="it">Esplora in italiano</a>
+      <a class="button button-outline" href="{{ '/en/' | relative_url }}" lang="en">Explore in English</a>
     </div>
   </div>
-  <div class="mark-panel grid min-w-0 place-items-center max-[850px]:max-w-[37rem]"><img src="{{ '/assets/brand/mark.png' | relative_url }}" width="308" height="308" alt=""></div>
+  <figure class="document-screen root-preview min-w-0">
+    <img src="{{ '/assets/screens/aurora-guide.webp' | relative_url }}" width="1480" height="712" alt="La guida Risovia mostra argomenti e domande del profilo dimostrativo Aurora Caffè">
+    <figcaption>La guida di Aurora Caffè, un assistente della demo.</figcaption>
+  </figure>
+</section>
+<section class="features">
+  <div class="page-width">
+    <h2>Esplora Risovia</h2>
+    <div class="case-index grid gap-4 md:grid-cols-3">
+      <article class="case-card flex flex-col">
+        <h3>Casi d’uso</h3>
+        <p>Leggi quattro conversazioni di esempio e il passaggio del documento usato in ogni risposta.</p>
+        <a class="text-link" href="{{ '/it/casi-d-uso/' | relative_url }}">Guarda i casi d’uso</a>
+      </article>
+      <article class="case-card flex flex-col">
+        <h3>Guida</h3>
+        <p>Apri una fonte, scopri cosa ricorda la chat e come si configura un assistente.</p>
+        <a class="text-link" href="{{ '/it/guida/' | relative_url }}">Leggi la guida</a>
+      </article>
+      <article class="case-card flex flex-col">
+        <h3>Demo</h3>
+        <p>Scegli un profilo, copia una domanda e provala nella chat Telegram.</p>
+        <a class="text-link" href="{{ '/it/demo/' | relative_url }}">Prova la demo</a>
+      </article>
+    </div>
+  </div>
 </section>
