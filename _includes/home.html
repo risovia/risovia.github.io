@@ -1,6 +1,6 @@
 {% assign home = site.data.home[page.lang] %}
 {% assign scenarios = site.data.scenarios[page.lang] %}
-{% assign example = scenarios.cases | first %}
+{% assign example = scenarios.cases | where: 'id', 'emporio' | first %}
 <section class="hero home-hero page-width grid items-center gap-[clamp(2rem,7vw,7rem)] min-[851px]:grid-cols-[minmax(0,1.12fr)_minmax(0,.88fr)]">
   <div>
     <p class="eyebrow">{{ home.eyebrow }}</p>
@@ -51,6 +51,7 @@
     </div>
   </div>
 </section>
+{% include home-evaluation.html show_setup=true %}
 <section class="closing page-width flex flex-wrap items-center justify-between gap-[1.8rem]">
   <div>
     <h2>{{ home.try_title }}</h2>
