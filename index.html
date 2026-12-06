@@ -13,7 +13,7 @@ description: "Dai a clienti e colleghi risposte verificabili dai tuoi manuali e 
       <a class="button button-outline" href="{{ '/en/' | relative_url }}" lang="en">Explore in English</a>
     </div>
   </div>
-  {% include hero-signal.html cases_url='/it/casi-d-uso/' example_label='Esempio dalla demo Emporio Verde' %}
+  {% include hero-archive.html %}
 </section>
 <section class="product-section">
   <div class="page-width grid gap-8 md:grid-cols-2">
@@ -25,6 +25,7 @@ description: "Dai a clienti e colleghi risposte verificabili dai tuoi manuali e 
       <h3>Il cliente può chiedere un chiarimento</h3>
       <p>Il cliente può chiedere una bozza del messaggio da mandare all’assistenza. Risovia riprende il contesto della stessa chat e può lasciare uno spazio per il numero d’ordine. Il cliente può leggere la procedura citata per controllare cosa serve.</p>
       <a class="text-link" href="{{ '/it/casi-d-uso/' | relative_url }}#emporio">Leggi la conversazione e la fonte</a>
+      {% include answer-example.html cases_url='/it/casi-d-uso/' example_label='Esempio dalla demo Emporio Verde' %}
     </div>
   </div>
   <div class="page-width">
@@ -37,6 +38,7 @@ description: "Dai a clienti e colleghi risposte verificabili dai tuoi manuali e 
     </figure>
   </div>
 </section>
+{% include work-scenes.html %}
 <section class="features">
   <div class="page-width">
     <h2>Come usare Risovia</h2>

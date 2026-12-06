@@ -1,17 +1,8 @@
-{% assign flow = site.data.motion[page.lang] %}
+{% assign art = site.data.illustrations[page.lang] %}
 {% assign profile = site.data.scenarios[page.lang].cases | where: 'id', 'emporio' | first %}
-<div class="signal-stage signal-stage-flow" data-hero-motion>
-  <div class="signal-document" aria-hidden="true">
-    <i class="signal-sheet signal-sheet-back"></i>
-    <i class="signal-sheet signal-sheet-mid"></i>
-    <div class="signal-sheet signal-sheet-front">
-      <span class="signal-paper-title">{{ profile.source }}</span>
-      <span class="signal-paper-line"></span>
-      <span class="signal-passage">{{ flow.selected_passage }}</span>
-    </div>
-  </div>
-  <div class="signal-route" aria-hidden="true"></div>
-  <figure class="answer-card signal-reply">
+<details class="product-example">
+  <summary>{{ art.transcript }}</summary>
+  <figure class="answer-card">
     <figcaption class="answer-head flex flex-wrap items-center gap-2">
       {% include brand-logo.html %}<span class="example-label">{{ include.example_label }}</span>
     </figcaption>
@@ -22,5 +13,4 @@
     </div>
     {% if include.source_link %}<a class="example-link text-link" href="{{ include.cases_url | relative_url }}#emporio">{{ include.source_link }}</a>{% endif %}
   </figure>
-  <button class="motion-replay" type="button" data-replay-motion hidden>{{ flow.replay }}</button>
-</div>
+</details>

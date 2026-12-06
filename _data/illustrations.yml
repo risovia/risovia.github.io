@@ -1,0 +1,16 @@
+it:
+  archive_alt: "Un raccoglitore aperto mostra una riga evidenziata che diventa un fumetto."
+  transcript: "Leggi la conversazione di esempio"
+  scenes_title: "Dove si usa Risovia"
+  scenes:
+    - {id: parcel, title: "Assistenza clienti", detail: "Riferimento dell’ordine", url: "/it/casi-d-uso/#emporio"}
+    - {id: manual, title: "Passaggio di turno", detail: "Checklist di chiusura", url: "/it/casi-d-uso/#aurora"}
+    - {id: team, title: "Inserimento di un collega", detail: "Programma del primo giorno", url: "/it/casi-d-uso/#orizzonte"}
+en:
+  archive_alt: "An open binder shows a highlighted line turning into a speech bubble."
+  transcript: "Read the sample conversation"
+  scenes_title: "Where teams use Risovia"
+  scenes:
+    - {id: parcel, title: "Customer support", detail: "Order reference", url: "/en/use-cases/#emporio"}
+    - {id: manual, title: "Shift handover", detail: "Closing checklist", url: "/en/use-cases/#aurora"}
+    - {id: team, title: "New starter onboarding", detail: "First-day plan", url: "/en/use-cases/#orizzonte"}

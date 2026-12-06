@@ -1,6 +1,5 @@
 it:
   replay: "Rivedi l’animazione"
-  selected_passage: "riferimento ordine, descrizione e foto"
   stage_title: "La stessa chat, una domanda in più"
   stage_caption: "Una conversazione di esempio con il profilo Emporio Verde."
   moment_question: "Il cliente segnala il danno"
@@ -11,7 +10,6 @@ it:
   source_label: "Dalla procedura"
 en:
   replay: "Replay animation"
-  selected_passage: "the order reference, a description and photographs"
   stage_title: "One more question in the same chat"
   stage_caption: "A sample conversation with the Emporio Verde demo profile."
   moment_question: "The customer reports damage"

@@ -1,0 +1,20 @@
+{% assign art = site.data.illustrations[page.lang] %}
+{% assign flow = site.data.motion[page.lang] %}
+<figure class="archive-stage" data-hero-motion>
+  <div class="archive-art" role="img" aria-label="{{ art.archive_alt | escape }}">
+    <div class="archive-book" aria-hidden="true">
+      <img class="archive-right" src="{{ '/assets/illustrations/raccoglitore.webp' | relative_url }}" alt="" width="1056" height="704" fetchpriority="high">
+      <img class="archive-left" src="{{ '/assets/illustrations/raccoglitore.webp' | relative_url }}" alt="" width="1056" height="704">
+      <span class="archive-sheet archive-sheet-first"></span>
+      <span class="archive-sheet archive-sheet-second"></span>
+      <span class="archive-tab"></span>
+      <span class="archive-passage"></span>
+    </div>
+    <div class="archive-bubble" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <figcaption class="archive-control">
+    <button class="motion-replay" type="button" data-replay-motion hidden>{{ flow.replay }}</button>
+  </figcaption>
+</figure>

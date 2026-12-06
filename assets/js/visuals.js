@@ -15,6 +15,7 @@ if ("IntersectionObserver" in window) {
   animateOnEntry("main > section:not(.hero), main .article-intro, main .guide-section", "section-entering", 0.12);
   animateOnEntry("[data-hero-motion]", "hero-flow-playing", 0.28);
   animateOnEntry("[data-story-beat]", "followup-beat-playing", 0.3);
+  animateOnEntry("[data-illustration-beat]", "illustration-beat-playing", 0.35);
 }
 
 document.querySelectorAll("[data-hero-motion]").forEach((stage) => {

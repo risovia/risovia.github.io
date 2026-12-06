@@ -10,7 +10,7 @@
       <a class="text-link" href="{{ home.details_url | relative_url }}">{{ home.details_cta }}</a>
     </div>
   </div>
-  {% include hero-signal.html cases_url=home.cases_url example_label=home.example source_link=home.source_link %}
+  {% include hero-archive.html %}
 </section>
 <section class="product-section">
   <div class="page-width grid items-center gap-10 lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)]">
@@ -20,6 +20,7 @@
         <p class="lead text-pretty">{{ paragraph }}</p>
       {% endfor %}
       <a class="text-link" href="{{ home.product_url | relative_url }}">{{ home.product_cta }}</a>
+      {% include answer-example.html cases_url=home.cases_url example_label=home.example source_link=home.source_link %}
     </div>
     <figure class="product-screen">
       <img src="{{ '/assets/screens/aurora-guide.webp' | relative_url }}" width="1480" height="712" alt="{{ home.screenshot_alt | escape }}" loading="lazy">
@@ -30,6 +31,7 @@
     {% include followup-story.html %}
   </div>
 </section>
+{% include work-scenes.html %}
 <section class="features">
   <div class="page-width">
     <h2>{{ home.features_title }}</h2>

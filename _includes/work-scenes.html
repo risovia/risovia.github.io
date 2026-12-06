@@ -1,0 +1,19 @@
+{% assign art = site.data.illustrations[page.lang] %}
+<section class="work-scenes">
+  <div class="page-width">
+    <h2>{{ art.scenes_title }}</h2>
+    <ul class="work-scenes-grid">
+      {% for scene in art.scenes %}
+        <li class="work-scene" data-illustration-beat>
+          <a href="{{ scene.url | relative_url }}">
+            <div class="work-scene-art" aria-hidden="true">
+              <div class="work-scene-prop work-scene-prop-{{ scene.id }}"></div>
+              <span class="work-scene-slip">{{ scene.detail }}</span>
+            </div>
+            <h3>{{ scene.title }}</h3>
+          </a>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
