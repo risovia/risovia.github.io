@@ -27,7 +27,9 @@
   <div class="page-width grid items-center gap-10 lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)]">
     <div>
       <h2>{{ home.product_title }}</h2>
-      <p class="lead text-pretty">{{ home.product_text }}</p>
+      {% for paragraph in home.product_text %}
+        <p class="lead text-pretty">{{ paragraph }}</p>
+      {% endfor %}
       <a class="text-link" href="{{ home.product_url | relative_url }}">{{ home.product_cta }}</a>
     </div>
     <figure class="product-screen">
