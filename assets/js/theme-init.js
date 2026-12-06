@@ -12,7 +12,7 @@
     document.documentElement.dataset.theme = dark ? "dark" : "light";
     document
       .querySelector('meta[name="theme-color"]')
-      ?.setAttribute("content", dark ? "#141d34" : "#f8f7f1");
+      ?.setAttribute("content", dark ? "#171412" : "#f5f2eb");
     if (remember) {
       choice = theme;
       try {

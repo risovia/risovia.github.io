@@ -3,7 +3,7 @@ title: "Assistente AI per documenti"
 description: "Dai a clienti e colleghi risposte verificabili dai tuoi manuali e dalle tue procedure. Prova Risovia su Telegram con domande di assistenza e onboarding."
 ---
 <section class="hero home-hero page-width grid items-center gap-[clamp(2rem,6vw,6rem)] min-[851px]:grid-cols-[minmax(0,1.12fr)_minmax(0,.88fr)]">
-  <div>
+  <div class="hero-text">
     <p class="eyebrow">Assistenti AI per manuali, cataloghi e procedure</p>
     <h1>Un assistente AI<br><em>per clienti e team.</em></h1>
     <p class="lead text-pretty">Con Risovia puoi usare le FAQ, i manuali e le procedure della tua azienda per rispondere in chat. Chi fa una domanda può consultare la fonte e chiedere un chiarimento nella stessa conversazione.</p>
@@ -13,10 +13,13 @@ description: "Dai a clienti e colleghi risposte verificabili dai tuoi manuali e 
       <a class="button button-outline" href="{{ '/en/' | relative_url }}" lang="en">Explore in English</a>
     </div>
   </div>
-  <figure class="document-screen root-preview min-w-0">
-    <img src="{{ '/assets/screens/aurora-guide.webp' | relative_url }}" width="1480" height="712" alt="La guida Risovia mostra argomenti e domande del profilo dimostrativo Aurora Caffè">
-    <figcaption>La guida di Aurora Caffè, un assistente della demo.</figcaption>
-  </figure>
+  <div class="signal-stage" data-signal-stage>
+    <canvas class="signal-canvas" aria-hidden="true"></canvas>
+    <figure class="document-screen root-preview min-w-0">
+      <img src="{{ '/assets/screens/aurora-guide.webp' | relative_url }}" width="1480" height="712" alt="La guida Risovia mostra argomenti e domande del profilo dimostrativo Aurora Caffè">
+      <figcaption>La guida di Aurora Caffè, un assistente della demo.</figcaption>
+    </figure>
+  </div>
 </section>
 <section class="product-section">
   <div class="page-width grid gap-8 md:grid-cols-2">

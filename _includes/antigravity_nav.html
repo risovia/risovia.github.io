@@ -4,7 +4,7 @@
     <a class="brand" href="{{ page.lang | prepend: '/' | append: '/' | relative_url }}">{% include brand-logo.html %}</a>
     <nav class="nav-links flex flex-wrap items-center max-[560px]:order-2 max-[560px]:w-full" aria-label="{% if page.lang == 'en' %}Main navigation{% else %}Navigazione principale{% endif %}">
       {% for item in nav %}
-      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      <a href="{{ item.url | relative_url }}"{% if item.url contains '/demo/' %} class="nav-demo"{% endif %}{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
       {% endfor %}
     </nav>
     <div class="nav-actions flex flex-wrap items-center">

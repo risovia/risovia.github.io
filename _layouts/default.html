@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% include seo.html %}
   {% if page.url == site.seo.website_page %}{% include schema.html %}{% endif %}
-  <meta name="theme-color" content="#F8F7F1">
+  <meta name="theme-color" content="#F5F2EB">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/brand/favicon.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/brand/apple-touch-icon.png' | relative_url }}">
   <script src="{{ '/assets/js/theme-init.js' | relative_url }}"></script>
@@ -17,6 +17,7 @@
   </script>
   <link rel="stylesheet" href="{{ '/assets/css/risovia.css' | relative_url }}">
   <script src="{{ '/assets/js/risovia.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/js/visuals.js' | relative_url }}" defer></script>
 </head>
 <body class="flex min-h-screen flex-col">
   <a class="skip-link" href="#main">{% if page.lang == 'en' %}Skip to content{% else %}Vai al contenuto{% endif %}</a>
