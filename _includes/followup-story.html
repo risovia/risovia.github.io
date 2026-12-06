@@ -1,0 +1,24 @@
+{% assign flow = site.data.motion[page.lang] %}
+{% assign profile = site.data.scenarios[page.lang].cases | where: 'id', 'emporio' | first %}
+<figure class="followup-story">
+  <figcaption class="followup-caption">
+    <h3>{{ flow.stage_title }}</h3>
+    <p>{{ flow.stage_caption }}</p>
+  </figcaption>
+  <ol class="followup-tour">
+    <li class="followup-beat" data-story-beat>
+      <h4>{{ flow.moment_question }}</h4>
+      <p class="followup-bubble followup-customer">{{ profile.question }}</p>
+    </li>
+    <li class="followup-beat" data-story-beat>
+      <h4>{{ flow.moment_answer }}</h4>
+      <p class="followup-bubble">{{ flow.short_answer }}</p>
+      <p class="followup-reference"><span aria-hidden="true"></span>{{ profile.source }}</p>
+    </li>
+    <li class="followup-beat" data-story-beat>
+      <h4>{{ flow.moment_follow }}</h4>
+      <p class="followup-bubble followup-customer">{{ profile.follow }}</p>
+      <blockquote class="followup-bubble followup-draft">{{ flow.drafted_message }}</blockquote>
+    </li>
+  </ol>
+</figure>

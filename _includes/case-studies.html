@@ -1,5 +1,6 @@
 {% assign scenarios = site.data.scenarios[page.lang] %}
 {% assign labels = scenarios.labels %}
+{% assign flow = site.data.motion[page.lang] %}
 <nav class="case-jumps flex flex-wrap gap-2" aria-label="{% if page.lang == 'en' %}Use cases{% else %}Casi d’uso{% endif %}">
   {% for example in scenarios.cases %}
   <a href="#{{ example.id }}">{{ example.name }}</a>
@@ -21,11 +22,12 @@
         <dt>{% if page.lang == 'en' %}Sample answer{% else %}Risposta di esempio{% endif %}</dt>
         <dd>{{ example.answer }}</dd>
       </dl>
-      <details class="case-source">
+      <details class="case-source" id="{{ example.id }}-source">
         <summary>{{ labels.source }}</summary>
-        <blockquote>
-          <p>{{ example.excerpt }}</p>
+        <blockquote class="case-source-document">
+          <span class="source-label">{{ flow.source_label }}</span>
           <cite>{{ example.source }}</cite>
+          <p><mark>{{ example.excerpt }}</mark></p>
         </blockquote>
       </details>
       <p class="case-follow"><strong>{{ labels.follow }}</strong> {{ example.follow }}</p>

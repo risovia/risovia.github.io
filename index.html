@@ -13,13 +13,7 @@ description: "Dai a clienti e colleghi risposte verificabili dai tuoi manuali e 
       <a class="button button-outline" href="{{ '/en/' | relative_url }}" lang="en">Explore in English</a>
     </div>
   </div>
-  <div class="signal-stage" data-signal-stage>
-    <canvas class="signal-canvas" aria-hidden="true"></canvas>
-    <figure class="document-screen root-preview min-w-0">
-      <img src="{{ '/assets/screens/aurora-guide.webp' | relative_url }}" width="1480" height="712" alt="La guida Risovia mostra argomenti e domande del profilo dimostrativo Aurora Caffè">
-      <figcaption>La guida di Aurora Caffè, un assistente della demo.</figcaption>
-    </figure>
-  </div>
+  {% include hero-signal.html cases_url='/it/casi-d-uso/' example_label='Esempio dalla demo Emporio Verde' %}
 </section>
 <section class="product-section">
   <div class="page-width grid gap-8 md:grid-cols-2">
@@ -32,6 +26,15 @@ description: "Dai a clienti e colleghi risposte verificabili dai tuoi manuali e 
       <p>Il cliente può chiedere una bozza del messaggio da mandare all’assistenza. Risovia riprende il contesto della stessa chat e può lasciare uno spazio per il numero d’ordine. Il cliente può leggere la procedura citata per controllare cosa serve.</p>
       <a class="text-link" href="{{ '/it/casi-d-uso/' | relative_url }}#emporio">Leggi la conversazione e la fonte</a>
     </div>
+  </div>
+  <div class="page-width">
+    {% include followup-story.html %}
+  </div>
+  <div class="page-width mt-9">
+    <figure class="product-screen max-w-3xl">
+      <img src="{{ '/assets/screens/aurora-guide.webp' | relative_url }}" width="1480" height="712" alt="La guida Risovia mostra argomenti e domande del profilo dimostrativo Aurora Caffè">
+      <figcaption>La guida di Aurora Caffè, un assistente della demo.</figcaption>
+    </figure>
   </div>
 </section>
 <section class="features">
